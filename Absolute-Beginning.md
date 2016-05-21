@@ -27,11 +27,10 @@ Windows... That's where the rub is, so to speak. Windows doesn't have a built-in
     + Edit your User's path variable. Do not delete anything. I recommend creating a text document on your desktop or something and pasting the values from here into the document for safety. 
     + Add a new value by clicking "New" and typing in as much of the path as you know. You can then click "Browse" to finish. It's important to have a value to edit instead of Browsing immediately, since not having a value results in you overwriting a previous value.
 + Click OK on everything and open a command prompt by either searching for "cmd" in windows or by pressing "Win+R" and typing "cmd" into the resulting window.
-+ Type "gcc" into this window and press enter. Theoretically you should see something like:
++ Type "gcc" into this window and press enter. Theoretically you should see something like
 
-    
-    gcc: fatal error: no input file
-    compilation terminated
+        gcc: fatal error: no input file
+        compilation terminated
 
 If so: *GREAT*, you're done! Otherwise... well, I'll have a video up in the future, but until then try uninstalling and reasoning your way through or looking up help/emailing me. Good luck!
 
