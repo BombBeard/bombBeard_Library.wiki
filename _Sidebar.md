@@ -1,4 +1,4 @@
-## Navigation
+## Library Navigation
 + [C](https://github.com/BombBeard/bombBeard_Library/wiki/C-Home-Page)
   + [Definitions](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/definitions.txt)
   + [World](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/hello.c)
