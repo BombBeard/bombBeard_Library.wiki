@@ -4,5 +4,5 @@ This wiki will \*hopefully\* guide you through the BombBeard library of code. He
 
 There are three main areas to this wiki:
 + Links to the [library](https://github.com/BombBeard/bombBeard_Library)
-+ Glossary and Definitions
++ [Glossary and Definitions](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/definitions.txt)
 + [Contact and Media Links](https://github.com/BombBeard/bombBeard_Library/wiki/Contact-and-About-Me)
