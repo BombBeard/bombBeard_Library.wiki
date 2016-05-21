@@ -7,7 +7,7 @@
     + [HelloWorld](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/hello.c)
     + Variables
 + Functions and Scope
-    + [Functions]()
+    + Functions
         +[By Value](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/byVal.c)
         +[By Reference](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/byRef.c)
     + [Scope](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/scope.c)
