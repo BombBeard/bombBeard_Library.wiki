@@ -1,3 +1,11 @@
 ## Navigation
-+ [C](https://github.com/BombBeard/bombBeard_Library/wiki/C-Home-Page)
-+ [Contact Info](https://github.com/BombBeard/bombBeard_Library/wiki/Contact-and-About-Me)
+[C](https://github.com/BombBeard/bombBeard_Library/wiki/C-Home-Page)
+    + [Definitions](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/definitions.txt)
+    + [Hello World](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/hello.c)
+    + [Function: By Value](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/byVal.c)
+    + [Function: By Reference](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/byRef.c)
+    + [Scope](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/scope.c)
+    + [Arrays](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/array.c)
+    + [Pointers](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/pointer.c)
+    + [File IO: Strings Output](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/string_File_Output.c)
+[Contact Info](https://github.com/BombBeard/bombBeard_Library/wiki/Contact-and-About-Me)
