@@ -6,3 +6,10 @@ There are three main areas to this wiki:
 + Guided navigation through the various parts of this library. If you prefer to explore the library alone, here is a link to the [library proper](https://github.com/BombBeard/bombBeard_Library).
 + [Glossary and Definitions](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/definitions.txt)
 + [Contact and Media Links](https://github.com/BombBeard/bombBeard_Library/wiki/Contact-and-About-Me)
+
+This library is broken up primarily by language names, with subsections referring to concepts in programming or larger projects in the language.
++ C
+  + [Example Code](https://github.com/BombBeard/bombBeard_Library/tree/master/c/exampleCode)
+  + Projects
+    + [Topic Timer](https://github.com/BombBeard/bombBeard_Library/tree/master/c/topicTimer)
+  + [BombBeard's Playground](https://github.com/BombBeard/bombBeard_Library/tree/master/c/BB_Playground)
