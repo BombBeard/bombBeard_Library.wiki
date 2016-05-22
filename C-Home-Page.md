@@ -1,7 +1,7 @@
 ## Language: C
 
 ### Concepts:
-+ Absolute Beginning
++ [Absolute Beginning](https://github.com/BombBeard/bombBeard_Library/wiki/Absolute-Beginning)
     + [Definitions](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/definitions.txt)
 + Basic Concepts
     + [HelloWorld](https://github.com/BombBeard/bombBeard_Library/blob/master/c/exampleCode/hello.c)
