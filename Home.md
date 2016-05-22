@@ -8,7 +8,7 @@ There are three main areas to this wiki:
 + [Contact and Media Links](https://github.com/BombBeard/bombBeard_Library/wiki/Contact-and-About-Me)
 
 This library is broken up primarily by language names, with subsections referring to concepts in programming or larger projects in the language.
-+ C
++ [C](https://github.com/BombBeard/bombBeard_Library/wiki/C-Home-Page)
   + [Example Code](https://github.com/BombBeard/bombBeard_Library/tree/master/c/exampleCode)
   + Projects
     + [Topic Timer](https://github.com/BombBeard/bombBeard_Library/tree/master/c/topicTimer)
